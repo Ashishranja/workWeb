@@ -1,0 +1,83 @@
+.messages {
+  display: flex;
+  justify-content: center;
+
+  .container {
+    width: 1400px;
+    padding: 50px 0;
+
+    .title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      h1 {
+        font-size: 2rem;
+        color: #333;
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+
+      th, td {
+        text-align: left;
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+      }
+
+      tr {
+        &:hover {
+          background-color: #f9f9f9;
+        }
+
+        &.active {
+          background-color: #e6ffe6;
+        }
+      }
+
+      .link {
+        text-decoration: none;
+        color: #1a73e8;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+
+      button {
+        background-color: #1dbf73;
+        color: white;
+        font-weight: 500;
+        border: none;
+        padding: 10px;
+        cursor: pointer;
+        border-radius: 4px;
+        transition: background-color 0.3s;
+
+        &:hover {
+          background-color: #17a664;
+        }
+      }
+    }
+
+    .error {
+      color: red;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+
+    .no-data {
+      text-align: center;
+      font-size: 1.2rem;
+      color: #777;
+    }
+  }
+}
